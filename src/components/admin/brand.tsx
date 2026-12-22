@@ -1,0 +1,1 @@
+export function BrandMark(){return <svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M18 4 4 29h8l6-11 6 11h8L18 4Z" fill="currentColor"/><path d="m18 25-5 9h10l-5-9Z" fill="currentColor" opacity=".55"/></svg>;}
